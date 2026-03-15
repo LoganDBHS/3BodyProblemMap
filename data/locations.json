@@ -20,7 +20,7 @@
       "icon": "city",
       "x": 450,
       "y": 1060,
-      "description": "After her father's death, Ye Wenjie is sent to a labor camp and later allowed to study astrophysics. Reading Rachel Carson's Silent Spring deepens her disillusionment with humanity's self-destructive nature, planting the seed that will lead her to invite an alien invasion."
+      "description": "After her father's death, Ye Wenjie studies astrophysics at university before being sent to a labor camp. Her brilliance in physics eventually brings her to the attention of Red Coast Base's leadership, who recruit her for the secret project."
     },
     {
       "id": "inner-mongolia-labor",
@@ -163,7 +163,7 @@
       "icon": "spaceship",
       "x": 2650,
       "y": 1300,
-      "description": "The Trisolaran fleet of a thousand warships launches toward Earth. At one percent the speed of light, the journey will take 450 years. The entire civilization stakes its future on this invasion — if they fail to reach Earth before their suns destroy them, the Trisolaran race ends."
+      "description": "The Trisolaran fleet of a thousand warships launches toward Earth. At one percent the speed of light, the journey will take 400 years. The entire civilization stakes its future on this invasion — if they fail to reach Earth before their suns destroy them, the Trisolaran race ends."
     },
     {
       "id": "trisolaris",
@@ -229,7 +229,7 @@
       "icon": "default",
       "x": 450,
       "y": 1600,
-      "description": "An aging Ye Wenjie meets Luo Ji in a park and plants the seed of cosmic sociology in his mind: two axioms — every civilization wants to survive, and the universe has finite resources. She tells him to think about what these axioms mean. This conversation, overheard by sophons, makes Luo Ji the Trisolarans' primary target."
+      "description": "An aging Ye Wenjie meets Luo Ji and plants the seed of cosmic sociology in his mind: two axioms — every civilization wants to survive, and the universe has finite resources. She tells him to think about what these axioms mean. This conversation, overheard by sophons, makes Luo Ji the Trisolarans' primary target."
     },
     {
       "id": "other-wallfacers",
@@ -240,7 +240,7 @@
       "icon": "military",
       "x": 580,
       "y": 1560,
-      "description": "Three Wallfacers devise desperate plans: Taylor builds a kamikaze fleet of brain-controlled soldiers, Rey Diaz plans to use hydrogen bombs to alter Earth's orbit, and Hines develops a device to imprint ideologies directly on human minds. Each is defeated by their Wallbreaker — a Trisolaran agent who publicly decodes their secret strategy."
+      "description": "Three Wallfacers devise desperate plans: Taylor builds a kamikaze fleet of brain-controlled soldiers, Rey Diaz plans to use massive stellar-class hydrogen bombs to threaten the destruction of the Sun and Earth itself, and Hines develops a device to imprint ideologies directly on human minds. Each is defeated by their Wallbreaker — a Trisolaran agent who publicly decodes their secret strategy."
     },
     {
       "id": "zhang-beihai-meteorites",
@@ -278,7 +278,7 @@
     {
       "id": "staircase-program",
       "name": "Staircase Program — Yun Tianming's Brain",
-      "book": 2,
+      "book": 3,
       "chapter": "The Staircase Program",
       "character": "Yun Tianming / Cheng Xin",
       "icon": "spaceship",
@@ -306,7 +306,7 @@
       "icon": "city",
       "x": 680,
       "y": 1800,
-      "description": "After being poisoned in an assassination attempt, Luo Ji enters hibernation and awakens nearly two centuries later. He finds a transformed world brimming with false confidence — humanity has built a grand fleet and believes it can defeat the Trisolarans. The complacency is about to be shattered."
+      "description": "Luo Ji enters hibernation along with other key figures, to be awakened when the Trisolaran fleet approaches. Nearly two centuries later, he wakes to find a transformed world brimming with false confidence — humanity has built a grand fleet and believes it can defeat the Trisolarans. The complacency is about to be shattered."
     },
     {
       "id": "hines-mental-seal",
@@ -317,7 +317,7 @@
       "icon": "default",
       "x": 750,
       "y": 1760,
-      "description": "Wallfacer Hines develops the Mental Seal — a device that can imprint unshakeable beliefs directly into the brain. He claims to use it to create defeatism-proof soldiers, but his true Wallfacer plan is revealed: he has secretly imprinted 'escape is the only option' into key military minds, including Zhang Beihai."
+      "description": "Wallfacer Hines develops the Mental Seal — a device that can imprint unshakeable beliefs directly into the brain. He claims to use it to create defeatism-proof soldiers, but his true Wallfacer plan is revealed: he has secretly imprinted the belief that 'escape is the only option' into key military personnel, creating a hidden corps of defeatists ready to flee when the time comes."
     },
     {
       "id": "natural-selection-mutiny",
@@ -410,7 +410,7 @@
     {
       "id": "bronze-age-trial",
       "name": "Earth — Bronze Age Trial",
-      "book": 2,
+      "book": 3,
       "chapter": "The Dark Forest",
       "character": "Bronze Age Crew",
       "icon": "city",
@@ -526,7 +526,7 @@
       "icon": "satellite-dish",
       "x": 900,
       "y": 1300,
-      "description": "After Trisolaris is destroyed, humanity builds gravitational wave antenna stations as early warning systems. Control of these stations becomes a flashpoint — Wade attempts to seize one to force through lightspeed drive development, but Cheng Xin stops him, choosing peace over survival once again."
+      "description": "After the Dark Forest strikes begin, humanity builds gravitational wave antenna stations as early warning and broadcast systems. These powerful transmitters can send signals across the galaxy, serving as both a deterrent and a last resort — if a dark forest strike is incoming, they can broadcast a warning or retaliation."
     },
     {
       "id": "wade-arrested",
@@ -574,14 +574,14 @@
     },
     {
       "id": "trisolaran-second-fleet",
-      "name": "Trisolaran Second Fleet — Withdrawal",
+      "name": "Trisolaran Fleet — Scatters",
       "book": 3,
       "chapter": "Broadcast Era",
       "character": "Trisolaran Civilization",
       "icon": "spaceship",
       "x": 2300,
       "y": 1600,
-      "description": "After the gravitational wave broadcast reveals both civilizations' locations, the Trisolaran fleet abruptly changes course and scatters into deep space. They abandon the invasion of Earth — it no longer matters. Both worlds are now marked for destruction by the Dark Forest. The Trisolarans become refugees in the void."
+      "description": "After the gravitational wave broadcast reveals both civilizations' locations, the original Trisolaran invasion fleet abruptly changes course and scatters into deep space. They abandon the invasion of Earth — their homeworld is now marked for destruction and there is nothing to return to. The Trisolarans become refugees in the void."
     },
     {
       "id": "australia-resettlement",
@@ -658,7 +658,7 @@
       "icon": "spaceship",
       "x": 1600,
       "y": 600,
-      "description": "Cheng Xin and her companion Guan Yifan escape the 2D collapse aboard a lightspeed ship built by Wade's team. They are among the last survivors of the solar system, hurtling into deep space at the speed of light."
+      "description": "Cheng Xin and Guan Yifan escape the 2D collapse aboard a lightspeed ship — the sole product of Wade's research program, completed after his execution. They are among the last survivors of the solar system, hurtling into deep space at the speed of light."
     },
     {
       "id": "solar-system-painting",
@@ -764,33 +764,35 @@
     "zhang-beihai-meteorites",
     "luo-ji-lake-house",
     "luo-ji-assassination",
+    "curse-broadcast",
     "staircase-program",
     "space-fleet-construction",
     "hibernation-awakening",
     "hines-mental-seal",
     "natural-selection-mutiny",
-    "doomsday-battle",
     "droplet-probe",
+    "doomsday-battle",
     "dark-battle",
-    "curse-broadcast",
     "star-187j3x1-destroyed",
     "luo-ji-snowfield",
     "dark-forest-deterrence",
-    "bronze-age-trial",
     "fleet-battle-aftermath",
+    "bronze-age-trial",
     "deterrence-era-peace",
-    "cheng-xin-swordholder",
-    "cheng-xin-hibernation",
     "halo-group",
+    "cheng-xin-swordholder",
     "droplet-blockade",
     "gravitational-wave-broadcast",
     "trisolaran-second-fleet",
     "australia-resettlement",
+    "cheng-xin-hibernation",
     "yun-tianming-fairy-tales",
+    "blue-space-voyage",
+    "four-dimensional-fragment",
     "trisolaris-destroyed",
     "gravitational-wave-antenna",
-    "wade-arrested",
     "wade-lightspeed-drive",
+    "wade-arrested",
     "black-domain-proposal",
     "bunker-era",
     "pluto-museum",
@@ -800,8 +802,6 @@
     "two-dimensional-strike",
     "solar-system-painting",
     "lightspeed-escape",
-    "blue-space-voyage",
-    "four-dimensional-fragment",
     "planet-blue",
     "universe-mass-loss",
     "pocket-universe",
