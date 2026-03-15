@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three-Body Problem — Interactive Space Map</title>
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <div id="app">
+    <svg id="map-svg"></svg>
+
+    <!-- Book selector -->
+    <div id="book-selector">
+      <button class="book-toggle active" data-book="1">Book 1: The Three-Body Problem</button>
+      <button class="book-toggle active" data-book="2">Book 2: The Dark Forest</button>
+      <button class="book-toggle active" data-book="3">Book 3: Death's End</button>
+      <button id="all-books-btn">All Books</button>
+    </div>
+
+    <!-- Info panel -->
+    <div id="info-panel" class="hidden">
+      <button id="info-close">&times;</button>
+      <div id="info-content">
+        <span id="info-book-badge" class="book-badge"></span>
+        <h2 id="info-name"></h2>
+        <p id="info-chapter" class="info-chapter"></p>
+        <p id="info-character" class="info-character"></p>
+        <p id="info-description"></p>
+        <p id="info-progress" class="info-progress"></p>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <div id="nav-controls">
+      <button id="prev-btn" class="nav-btn" disabled>&larr; Previous</button>
+      <button id="next-btn" class="nav-btn">Next &rarr;</button>
+    </div>
+
+    <!-- Zoom controls -->
+    <div id="zoom-controls">
+      <button id="zoom-in-btn" class="zoom-btn">+</button>
+      <button id="zoom-out-btn" class="zoom-btn">&minus;</button>
+      <button id="fit-all-btn" class="zoom-btn">Fit All</button>
+    </div>
+
+    <!-- Tooltip -->
+    <div id="tooltip" class="hidden"></div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
