@@ -12,6 +12,28 @@
       "description": "During the Cultural Revolution, young astrophysicist Ye Wenjie watches her father — a physics professor — beaten to death by Red Guards for refusing to denounce fundamental physics. This trauma shapes her entire worldview and sets the trilogy in motion."
     },
     {
+      "id": "ye-wenjie-university",
+      "name": "Tsinghua University — Ye Wenjie's Studies",
+      "book": 1,
+      "chapter": "Silent Spring",
+      "character": "Ye Wenjie",
+      "icon": "city",
+      "x": 450,
+      "y": 1060,
+      "description": "After her father's death, Ye Wenjie is sent to a labor camp and later allowed to study astrophysics. Reading Rachel Carson's Silent Spring deepens her disillusionment with humanity's self-destructive nature, planting the seed that will lead her to invite an alien invasion."
+    },
+    {
+      "id": "inner-mongolia-labor",
+      "name": "Inner Mongolia — Construction Corps",
+      "book": 1,
+      "chapter": "Silent Spring",
+      "character": "Ye Wenjie",
+      "icon": "forest",
+      "x": 300,
+      "y": 1100,
+      "description": "Ye Wenjie is sent to the Inner Mongolia Production and Construction Corps, where she witnesses the destruction of the region's ancient forests. The clear-cutting of these primeval woods mirrors her growing conviction that humanity is a destructive force on its own planet — a cancer that perhaps deserves to be cured."
+    },
+    {
       "id": "red-coast-base",
       "name": "Red Coast Base",
       "book": 1,
@@ -23,6 +45,61 @@
       "description": "A secret military installation in Inner Mongolia designed to search for extraterrestrial intelligence. Ye Wenjie, assigned here after her imprisonment, discovers she can use the sun as an amplifier to boost radio signals across interstellar distances."
     },
     {
+      "id": "ye-wenjie-sends-message",
+      "name": "Red Coast Base — First Contact",
+      "book": 1,
+      "chapter": "Red Coast IV",
+      "character": "Ye Wenjie",
+      "icon": "satellite-dish",
+      "x": 380,
+      "y": 1200,
+      "description": "Ye Wenjie receives a warning from a pacifist Trisolaran: 'Do not answer!' But disillusioned with humanity after the Cultural Revolution, she deliberately responds: 'Come here! I will help you conquer this world.' This single act seals Earth's fate and begins the Trisolaran invasion."
+    },
+    {
+      "id": "frontiers-of-science",
+      "name": "Frontiers of Science Group",
+      "book": 1,
+      "chapter": "The Frontiers of Science",
+      "character": "Wang Miao",
+      "icon": "city",
+      "x": 500,
+      "y": 1080,
+      "description": "Wang Miao infiltrates the Frontiers of Science, an academic organization secretly influenced by the ETO. Through this group, prominent scientists are being driven to despair and suicide by the sophon-induced failures of particle physics experiments. The 'physics doesn't exist' crisis is spreading."
+    },
+    {
+      "id": "wang-miao-countdown",
+      "name": "Wang Miao's Lab — The Countdown",
+      "book": 1,
+      "chapter": "The Shooter and the Farmer",
+      "character": "Wang Miao",
+      "icon": "default",
+      "x": 550,
+      "y": 1020,
+      "description": "Nanomaterials researcher Wang Miao begins seeing a mysterious countdown burned into his retinas and appearing in photographs. The countdown, caused by sophon interference, is a warning from the Trisolarans to stop his research. This terror campaign demonstrates the sophons' power to manipulate individual humans."
+    },
+    {
+      "id": "shi-qiang-investigation",
+      "name": "Battle Command Center — Shi Qiang",
+      "book": 1,
+      "chapter": "The Battle Command Center",
+      "character": "Shi Qiang (Da Shi)",
+      "icon": "military",
+      "x": 630,
+      "y": 1100,
+      "description": "Gruff detective Shi Qiang ('Da Shi') leads Wang Miao into the secret multinational military effort tracking the ETO. Shi Qiang's street-smart pragmatism contrasts with the scientists' existential despair, and he becomes the unlikely backbone of humanity's ground-level resistance against the conspiracy."
+    },
+    {
+      "id": "cosmic-microwave-background",
+      "name": "The Universe Blinks — CMB Anomaly",
+      "book": 1,
+      "chapter": "The Universe Flickers",
+      "character": "Wang Miao",
+      "icon": "cosmic",
+      "x": 700,
+      "y": 1000,
+      "description": "Wang Miao photographs the cosmic microwave background and discovers it is flickering in sync with his countdown. The entire universe appears to be communicating a threat aimed at him personally. This is the sophons' most dramatic display of power — making the cosmos itself seem to respond to one man's defiance."
+    },
+    {
       "id": "three-body-vr-game",
       "name": "Three-Body VR Game",
       "book": 1,
@@ -32,6 +109,61 @@
       "x": 2400,
       "y": 1200,
       "description": "A mysterious online VR game that simulates life on a planet orbiting three suns. Players experience the chaotic Stable and Chaotic Eras. Wang Miao realizes the game depicts the actual conditions on Trisolaris — a real civilization struggling to survive in an unpredictable three-body star system."
+    },
+    {
+      "id": "human-formation-computer",
+      "name": "Three-Body Game — Human Computer",
+      "book": 1,
+      "chapter": "Von Neumann and the Human Computer",
+      "character": "Wang Miao",
+      "icon": "cosmic",
+      "x": 2450,
+      "y": 1280,
+      "description": "In one of the game's most surreal levels, the Trisolaran civilization builds a computer out of thirty million soldiers holding signal flags, forming logic gates and memory registers on a vast plain. This human-formation computer calculates the three-body problem — a stunning visualization of both desperation and ingenuity."
+    },
+    {
+      "id": "three-body-game-pendulum",
+      "name": "Three-Body Game — Pendulum Monument",
+      "book": 1,
+      "chapter": "Erta,Erta, Erta",
+      "character": "Wang Miao",
+      "icon": "cosmic",
+      "x": 2350,
+      "y": 1350,
+      "description": "In the game's final revelation, the Trisolaran civilization builds a massive pendulum monument to mark the end of their attempts to solve the three-body problem. After 193 civilizations have risen and fallen, they abandon hope of predicting their suns' movements and turn instead to the stars — to find a new home. Earth."
+    },
+    {
+      "id": "eto-meeting",
+      "name": "ETO Summit — Panoramic Hall",
+      "book": 1,
+      "chapter": "The Earth-Trisolaris Organization",
+      "character": "Ye Wenjie / Mike Evans",
+      "icon": "city",
+      "x": 480,
+      "y": 1300,
+      "description": "The Earth-Trisolaris Organization holds its secret summit, revealing its three factions: Adventists who want humanity destroyed, Redemptionists who worship Trisolaran culture, and Survivors who hope to collaborate. Ye Wenjie, the spiritual leader, realizes she has lost control to the extremist Evans."
+    },
+    {
+      "id": "sophon-construction",
+      "name": "Trisolaris — Sophon Construction",
+      "book": 1,
+      "chapter": "Sophon",
+      "character": "Trisolaran Civilization",
+      "icon": "cosmic",
+      "x": 2500,
+      "y": 1300,
+      "description": "The Trisolarans unfold a proton from 11 dimensions into 2 dimensions, etch a supercomputer onto its surface, then fold it back into a single proton — creating a 'sophon.' Two sophons are sent to Earth at light speed to disrupt particle accelerators and spy on humanity, locking Earth's science in place."
+    },
+    {
+      "id": "trisolaran-fleet-launch",
+      "name": "Trisolaris — Fleet Launch",
+      "book": 1,
+      "chapter": "Sophon",
+      "character": "Trisolaran Civilization",
+      "icon": "spaceship",
+      "x": 2650,
+      "y": 1300,
+      "description": "The Trisolaran fleet of a thousand warships launches toward Earth. At one percent the speed of light, the journey will take 450 years. The entire civilization stakes its future on this invasion — if they fail to reach Earth before their suns destroy them, the Trisolaran race ends."
     },
     {
       "id": "trisolaris",
@@ -56,26 +188,26 @@
       "description": "The ETO's ship Judgment Day is intercepted in the Panama Canal using Operation Guzheng — nano-filament wires stretched across the canal slice the ship into sections, killing everyone aboard. The ship's hard drives are recovered, revealing critical intelligence about the Trisolaran invasion plan."
     },
     {
-      "id": "ye-wenjie-sends-message",
-      "name": "Red Coast Base — First Contact",
+      "id": "ye-wenjie-confession",
+      "name": "Red Coast Ruins — Ye Wenjie's Confession",
       "book": 1,
-      "chapter": "Red Coast IV",
+      "chapter": "No One Repents",
       "character": "Ye Wenjie",
       "icon": "satellite-dish",
-      "x": 380,
-      "y": 1200,
-      "description": "Ye Wenjie receives a warning from a pacifist Trisolaran: 'Do not answer!' But disillusioned with humanity after the Cultural Revolution, she deliberately responds: 'Come here! I will help you conquer this world.' This single act seals Earth's fate and begins the Trisolaran invasion."
+      "x": 420,
+      "y": 1350,
+      "description": "At the ruins of Red Coast Base, an elderly Ye Wenjie confesses to Wang Miao and Da Shi that she was the one who contacted Trisolaris. She shows no remorse — to her, humanity's cruelty justified inviting an outside force. Her confession is quiet, final, and devastating."
     },
     {
-      "id": "sophon-construction",
-      "name": "Trisolaris — Sophon Construction",
+      "id": "un-crisis-meeting",
+      "name": "United Nations — Trisolaran Crisis",
       "book": 1,
-      "chapter": "Sophon",
-      "character": "Trisolaran Civilization",
-      "icon": "cosmic",
-      "x": 2500,
-      "y": 1300,
-      "description": "The Trisolarans unfold a proton from 11 dimensions into 2 dimensions, etch a supercomputer onto its surface, then fold it back into a single proton — creating a 'sophon.' Two sophons are sent to Earth at light speed to disrupt particle accelerators and spy on humanity, locking Earth's science in place."
+      "chapter": "The Crisis Era",
+      "character": "World Leaders",
+      "icon": "city",
+      "x": 520,
+      "y": 1460,
+      "description": "With the ETO dismantled and the Trisolaran invasion confirmed, world leaders convene at the United Nations. Humanity learns it has 400 years before the fleet arrives but faces an enemy that can monitor every communication and has frozen scientific progress with sophons. The Crisis Era begins."
     },
     {
       "id": "wallfacer-project",
@@ -85,8 +217,41 @@
       "character": "Luo Ji",
       "icon": "city",
       "x": 500,
-      "y": 1300,
+      "y": 1550,
       "description": "With sophons monitoring all human communication, the UN devises the Wallfacer Project: four individuals are given unlimited resources to develop secret defense plans entirely within their own minds, where the sophons cannot read. Luo Ji, an unremarkable astronomer, is unexpectedly chosen as the fourth Wallfacer."
+    },
+    {
+      "id": "ye-wenjie-cosmic-sociology",
+      "name": "Ye Wenjie's Last Lesson — Cosmic Sociology",
+      "book": 2,
+      "chapter": "The Dark Forest",
+      "character": "Ye Wenjie / Luo Ji",
+      "icon": "default",
+      "x": 450,
+      "y": 1600,
+      "description": "An aging Ye Wenjie meets Luo Ji in a park and plants the seed of cosmic sociology in his mind: two axioms — every civilization wants to survive, and the universe has finite resources. She tells him to think about what these axioms mean. This conversation, overheard by sophons, makes Luo Ji the Trisolarans' primary target."
+    },
+    {
+      "id": "other-wallfacers",
+      "name": "The Other Wallfacers' Plans",
+      "book": 2,
+      "chapter": "The Wallfacers",
+      "character": "Taylor / Hines / Rey Diaz",
+      "icon": "military",
+      "x": 580,
+      "y": 1560,
+      "description": "Three Wallfacers devise desperate plans: Taylor builds a kamikaze fleet of brain-controlled soldiers, Rey Diaz plans to use hydrogen bombs to alter Earth's orbit, and Hines develops a device to imprint ideologies directly on human minds. Each is defeated by their Wallbreaker — a Trisolaran agent who publicly decodes their secret strategy."
+    },
+    {
+      "id": "zhang-beihai-meteorites",
+      "name": "Space Command — Zhang Beihai's Plan",
+      "book": 2,
+      "chapter": "The Dark Forest",
+      "character": "Zhang Beihai",
+      "icon": "military",
+      "x": 700,
+      "y": 1600,
+      "description": "Military officer Zhang Beihai secretly collects meteorite fragments containing strong-interaction material and fashions them into bullets. He assassinates key scientists who advocate for slower propulsion technologies, ensuring humanity develops radiation-drive ships capable of reaching near-light speed. His defeatist strategy is hidden behind unwavering loyalty."
     },
     {
       "id": "luo-ji-lake-house",
@@ -96,19 +261,74 @@
       "character": "Luo Ji",
       "icon": "forest",
       "x": 550,
-      "y": 1500,
+      "y": 1680,
       "description": "Instead of working on planetary defense, Luo Ji uses his Wallfacer powers to live a life of luxury — finding his dream woman, settling in a lakeside estate, and ignoring the approaching invasion. He begins to understand Ye Wenjie's 'cosmic sociology' axioms only after the dream is shattered."
     },
     {
-      "id": "curse-broadcast",
-      "name": "Deep Space — Curse Broadcast",
+      "id": "luo-ji-assassination",
+      "name": "Luo Ji — Assassination Attempts",
+      "book": 2,
+      "chapter": "The Spell",
+      "character": "Luo Ji",
+      "icon": "default",
+      "x": 620,
+      "y": 1740,
+      "description": "The Trisolarans, uniquely afraid of Luo Ji among all the Wallfacers, repeatedly attempt to assassinate him through ETO agents. These attacks confirm that Luo Ji — the seemingly laziest Wallfacer — is unknowingly close to the most dangerous truth in the universe: the Dark Forest theory."
+    },
+    {
+      "id": "staircase-program",
+      "name": "Staircase Program — Yun Tianming's Brain",
+      "book": 2,
+      "chapter": "The Staircase Program",
+      "character": "Yun Tianming / Cheng Xin",
+      "icon": "spaceship",
+      "x": 1200,
+      "y": 1100,
+      "description": "A desperate gambit to send intelligence to the Trisolaran fleet: terminally ill Yun Tianming's brain is extracted and launched toward the incoming fleet on a radiation sail, propelled by nuclear explosions. Cheng Xin, who nominated him, carries the guilt of this decision through the centuries."
+    },
+    {
+      "id": "space-fleet-construction",
+      "name": "Earth — Space Fleet Construction",
+      "book": 2,
+      "chapter": "The Dark Forest",
+      "character": "Humanity",
+      "icon": "space-station",
+      "x": 800,
+      "y": 1650,
+      "description": "Over two centuries, humanity channels its resources into building a massive space fleet. Underground cities, space elevators, and orbital shipyards transform civilization. By the time the Doomsday Battle approaches, humanity fields over 2,000 stellar-class warships and believes itself ready to face the Trisolarans."
+    },
+    {
+      "id": "hibernation-awakening",
+      "name": "Crisis Era — Hibernation & Awakening",
       "book": 2,
       "chapter": "The Dark Forest",
       "character": "Luo Ji",
-      "icon": "tower",
-      "x": 1800,
-      "y": 400,
-      "description": "Luo Ji broadcasts the coordinates of a distant star (187J3X1) into the universe as an experiment. Years later, that star is destroyed — proving the Dark Forest theory: the universe is full of hidden civilizations that destroy any civilization whose location is revealed. This is Luo Ji's weapon."
+      "icon": "city",
+      "x": 680,
+      "y": 1800,
+      "description": "After being poisoned in an assassination attempt, Luo Ji enters hibernation and awakens nearly two centuries later. He finds a transformed world brimming with false confidence — humanity has built a grand fleet and believes it can defeat the Trisolarans. The complacency is about to be shattered."
+    },
+    {
+      "id": "hines-mental-seal",
+      "name": "Hines — Mental Seal Technology",
+      "book": 2,
+      "chapter": "The Dark Forest",
+      "character": "Bill Hines",
+      "icon": "default",
+      "x": 750,
+      "y": 1760,
+      "description": "Wallfacer Hines develops the Mental Seal — a device that can imprint unshakeable beliefs directly into the brain. He claims to use it to create defeatism-proof soldiers, but his true Wallfacer plan is revealed: he has secretly imprinted 'escape is the only option' into key military minds, including Zhang Beihai."
+    },
+    {
+      "id": "natural-selection-mutiny",
+      "name": "Natural Selection — Mutiny",
+      "book": 2,
+      "chapter": "The Dark Forest",
+      "character": "Zhang Beihai",
+      "icon": "spaceship",
+      "x": 1100,
+      "y": 950,
+      "description": "Zhang Beihai, awakened from hibernation, seizes control of the starship Natural Selection and flees into deep space. He has always believed humanity cannot win and that escape is the only survival strategy. His mutiny triggers a chain of dark events as fleeing ships face the grim logic of limited resources."
     },
     {
       "id": "doomsday-battle",
@@ -122,6 +342,61 @@
       "description": "Earth's combined space fleet of over 2,000 warships engages a single Trisolaran probe — the 'droplet.' The probe, made of strong-interaction material, is indestructible and moves at near-light speed. It annihilates the entire fleet in minutes. Humanity's military confidence is shattered."
     },
     {
+      "id": "droplet-probe",
+      "name": "Trisolaran Probe — The Droplet",
+      "book": 2,
+      "chapter": "Doomsday Battle",
+      "character": "Humanity",
+      "icon": "cosmic",
+      "x": 950,
+      "y": 960,
+      "description": "The Trisolaran 'droplet' — a tear-shaped probe with a perfectly smooth strong-interaction surface — is initially mistaken for a peace offering. When it activates, it moves through the fleet like a bullet through tissue paper, destroying two thousand ships and killing millions. Its beauty and lethality are the same thing."
+    },
+    {
+      "id": "dark-battle",
+      "name": "Deep Space — The Dark Battle",
+      "book": 2,
+      "chapter": "The Dark Forest",
+      "character": "Bronze Age / Blue Space Crews",
+      "icon": "spaceship",
+      "x": 1700,
+      "y": 500,
+      "description": "The fleeing starships face a terrible calculus: there are not enough resources for all to survive. In the 'dark battle,' the ships turn on each other. The survivors cannibalize the defeated vessels for fuel and supplies, proving that the Dark Forest dynamic applies even within a single species."
+    },
+    {
+      "id": "curse-broadcast",
+      "name": "Deep Space — Curse Broadcast",
+      "book": 2,
+      "chapter": "The Dark Forest",
+      "character": "Luo Ji",
+      "icon": "tower",
+      "x": 1800,
+      "y": 400,
+      "description": "Luo Ji broadcasts the coordinates of a distant star (187J3X1) into the universe as an experiment. Years later, that star is destroyed — proving the Dark Forest theory: the universe is full of hidden civilizations that destroy any civilization whose location is revealed. This is Luo Ji's weapon."
+    },
+    {
+      "id": "luo-ji-snowfield",
+      "name": "Luo Ji — Snowfield Standoff",
+      "book": 2,
+      "chapter": "The Dark Forest",
+      "character": "Luo Ji",
+      "icon": "default",
+      "x": 750,
+      "y": 1850,
+      "description": "On a frozen snowfield, a broken and despairing Luo Ji holds a dead-man's switch linked to a broadcast of Earth's coordinates. He confronts the Trisolarans with the ultimate threat: if they don't stop the invasion, he'll reveal both civilizations' locations. It's mutually assured destruction at a cosmic scale — and it works."
+    },
+    {
+      "id": "star-187j3x1-destroyed",
+      "name": "Star 187J3X1 — Destroyed",
+      "book": 2,
+      "chapter": "The Dark Forest",
+      "character": "Luo Ji",
+      "icon": "star",
+      "x": 2500,
+      "y": 2600,
+      "description": "Decades after Luo Ji broadcast its coordinates, the distant star 187J3X1 is destroyed by an unknown Dark Forest strike. This confirms the theory: broadcast a location, and something in the universe will destroy it. The proof arrives like a death sentence for every visible civilization."
+    },
+    {
       "id": "dark-forest-deterrence",
       "name": "Dark Forest Deterrence System",
       "book": 2,
@@ -131,6 +406,39 @@
       "x": 1000,
       "y": 800,
       "description": "Luo Ji establishes mutual assured destruction: he can broadcast Earth's and Trisolaris's coordinates to the universe, triggering destruction of both worlds. The Trisolarans halt their invasion. Luo Ji becomes the 'Swordholder' — the lonely guardian who must credibly threaten to kill everyone to keep the peace."
+    },
+    {
+      "id": "bronze-age-trial",
+      "name": "Earth — Bronze Age Trial",
+      "book": 2,
+      "chapter": "The Dark Forest",
+      "character": "Bronze Age Crew",
+      "icon": "city",
+      "x": 850,
+      "y": 1940,
+      "description": "The crew of the Bronze Age, one of the ships that survived the dark battle by attacking its companions, returns to Earth and is put on trial for murder. Society condemns them as criminals, unable to accept that the same survival logic governs all civilizations. The crew is imprisoned — punished for proving the Dark Forest applies to humans too."
+    },
+    {
+      "id": "fleet-battle-aftermath",
+      "name": "Earth — Fleet Battle Aftermath",
+      "book": 2,
+      "chapter": "The Dark Forest",
+      "character": "Humanity",
+      "icon": "city",
+      "x": 800,
+      "y": 1900,
+      "description": "In the wake of the Doomsday Battle, humanity plunges into despair. The triumphalism of the Crisis Era is replaced by existential terror. The surviving fleet fragments become outcasts, feared for their knowledge of the 'dark battle.' Earth must reckon with its own hubris and fragility."
+    },
+    {
+      "id": "deterrence-era-peace",
+      "name": "Earth — Deterrence Era Peace",
+      "book": 3,
+      "chapter": "Deterrence Era",
+      "character": "Humanity",
+      "icon": "city",
+      "x": 900,
+      "y": 2050,
+      "description": "Under the shield of Dark Forest deterrence, humanity enters a golden age. Trisolaran technology flows to Earth, advancing science by centuries. But the peace is fragile — it depends entirely on the credibility of the Swordholder. As comfort grows, humanity begins to see Luo Ji's terrifying vigil as inhumane."
     },
     {
       "id": "cheng-xin-swordholder",
@@ -144,6 +452,39 @@
       "description": "After 54 years, humanity votes to replace Luo Ji with aerospace engineer Cheng Xin as Swordholder. Within minutes of the handover, the Trisolarans attack — correctly judging that Cheng Xin lacks the will to trigger mutual destruction. Deterrence fails. The Trisolaran fleet resumes its approach."
     },
     {
+      "id": "cheng-xin-hibernation",
+      "name": "Cheng Xin — Enters Hibernation",
+      "book": 3,
+      "chapter": "Deterrence Era",
+      "character": "Cheng Xin",
+      "icon": "space-station",
+      "x": 1000,
+      "y": 2100,
+      "description": "Devastated by the failure of deterrence, Cheng Xin enters hibernation to escape her guilt. She will awaken multiple times across centuries, each time finding a transformed world shaped by consequences of her choices. Her repeated awakenings structure the final book like time-lapse photography of civilization's decline."
+    },
+    {
+      "id": "halo-group",
+      "name": "Halo Group — Cheng Xin's Company",
+      "book": 3,
+      "chapter": "Deterrence Era",
+      "character": "Cheng Xin",
+      "icon": "city",
+      "x": 1100,
+      "y": 1050,
+      "description": "Cheng Xin inherits a star from Yun Tianming and uses it to found the Halo Group, an aerospace company. The company becomes central to humanity's later efforts, symbolizing the economic and technological infrastructure needed for survival. It's also the thread connecting Cheng Xin to Yun Tianming across centuries."
+    },
+    {
+      "id": "droplet-blockade",
+      "name": "Solar System — Droplet Blockade",
+      "book": 3,
+      "chapter": "Broadcast Era",
+      "character": "Humanity",
+      "icon": "cosmic",
+      "x": 1000,
+      "y": 1100,
+      "description": "After deterrence fails, Trisolaran droplets blockade the sun to prevent any gravitational wave broadcast from Earth. The droplets patrol the solar system like sentinels, ready to destroy any transmitter. Humanity is trapped and silenced — unable to invoke the one weapon that could save them."
+    },
+    {
       "id": "gravitational-wave-broadcast",
       "name": "Gravity & Blue Space — Broadcast",
       "book": 3,
@@ -153,6 +494,17 @@
       "x": 2000,
       "y": 300,
       "description": "The starship Gravity, far from Earth, broadcasts the coordinates of both Trisolaris and Earth into the universe using gravitational waves. The Dark Forest strike is now inevitable for both civilizations. The countdown to destruction begins."
+    },
+    {
+      "id": "yun-tianming-fairy-tales",
+      "name": "Yun Tianming — The Fairy Tales",
+      "book": 3,
+      "chapter": "Yun Tianming's Fairy Tales",
+      "character": "Yun Tianming / Cheng Xin",
+      "icon": "default",
+      "x": 1150,
+      "y": 1150,
+      "description": "Yun Tianming, now living among the Trisolarans, is allowed one monitored conversation with Cheng Xin. He hides critical survival information inside three fairy tales — encoded metaphors about lightspeed travel, dimensional strikes, and pocket universes. Decoding these stories becomes humanity's most important intelligence task."
     },
     {
       "id": "trisolaris-destroyed",
@@ -166,6 +518,50 @@
       "description": "A Dark Forest strike arrives from the depths of space: a 'photoid' — a small projectile moving at light speed — hits one of the three suns in the Alpha Centauri system, turning it into a flat 2D surface that expands outward, consuming Trisolaris and everything nearby. The Trisolaran homeworld is annihilated."
     },
     {
+      "id": "gravitational-wave-antenna",
+      "name": "Gravitational Wave Antenna Station",
+      "book": 3,
+      "chapter": "Bunker Era",
+      "character": "Cheng Xin / Wade",
+      "icon": "satellite-dish",
+      "x": 900,
+      "y": 1300,
+      "description": "After Trisolaris is destroyed, humanity builds gravitational wave antenna stations as early warning systems. Control of these stations becomes a flashpoint — Wade attempts to seize one to force through lightspeed drive development, but Cheng Xin stops him, choosing peace over survival once again."
+    },
+    {
+      "id": "wade-arrested",
+      "name": "Wade's Arrest — 'You'll Regret This'",
+      "book": 3,
+      "chapter": "Bunker Era",
+      "character": "Thomas Wade / Cheng Xin",
+      "icon": "military",
+      "x": 1150,
+      "y": 1350,
+      "description": "When Cheng Xin awakens and discovers Wade has been developing weapons, she invokes her authority to shut him down. Wade surrenders without a fight, but delivers his final prophecy: 'Lose your humanity, and you lose much. Lose your inhumanity, and you lose everything.' He is executed. History proves him right."
+    },
+    {
+      "id": "wade-lightspeed-drive",
+      "name": "Wade's Lightspeed Drive Research",
+      "book": 3,
+      "chapter": "Bunker Era",
+      "character": "Thomas Wade",
+      "icon": "spaceship",
+      "x": 1200,
+      "y": 1250,
+      "description": "Thomas Wade, the ruthless former head of the Staircase Program, dedicates decades to developing lightspeed propulsion — humanity's only hope of escaping a Dark Forest strike. When Cheng Xin returns from hibernation and learns he's building weapons, she forces him to surrender. He goes quietly, saying only: 'You'll regret this.'"
+    },
+    {
+      "id": "black-domain-proposal",
+      "name": "Black Domain Proposal",
+      "book": 3,
+      "chapter": "Bunker Era",
+      "character": "Humanity",
+      "icon": "cosmic",
+      "x": 1050,
+      "y": 1400,
+      "description": "Scientists propose creating a 'black domain' — reducing the speed of light around the solar system to below escape velocity, effectively trapping everything inside forever. This would signal to the universe that Earth is no longer a threat. But it means humanity could never leave. The debate between safety and freedom becomes existential."
+    },
+    {
       "id": "bunker-era",
       "name": "Solar System — Bunker Era",
       "book": 3,
@@ -173,8 +569,74 @@
       "character": "Cheng Xin",
       "icon": "space-station",
       "x": 800,
-      "y": 1050,
+      "y": 1500,
       "description": "Humanity retreats behind the gas giants Jupiter and Saturn, building space cities in their shadows. They believe the giant planets will shield them from a 2D strike. But they are wrong about the nature of the attack that will come."
+    },
+    {
+      "id": "trisolaran-second-fleet",
+      "name": "Trisolaran Second Fleet — Withdrawal",
+      "book": 3,
+      "chapter": "Broadcast Era",
+      "character": "Trisolaran Civilization",
+      "icon": "spaceship",
+      "x": 2300,
+      "y": 1600,
+      "description": "After the gravitational wave broadcast reveals both civilizations' locations, the Trisolaran fleet abruptly changes course and scatters into deep space. They abandon the invasion of Earth — it no longer matters. Both worlds are now marked for destruction by the Dark Forest. The Trisolarans become refugees in the void."
+    },
+    {
+      "id": "australia-resettlement",
+      "name": "Australia — The Great Resettlement",
+      "book": 3,
+      "chapter": "Broadcast Era",
+      "character": "Humanity",
+      "icon": "city",
+      "x": 650,
+      "y": 2000,
+      "description": "After deterrence fails, the Trisolarans force all of humanity into a reservation in Australia, planning a slow extinction through starvation. Billions are crowded into the continent. Civilization collapses into chaos and cannibalism before the Gravity's broadcast changes everything and the Trisolarans withdraw."
+    },
+    {
+      "id": "pluto-museum",
+      "name": "Pluto — Luo Ji's Museum",
+      "book": 3,
+      "chapter": "Bunker Era",
+      "character": "Luo Ji",
+      "icon": "planet",
+      "x": 750,
+      "y": 1570,
+      "description": "The aged Luo Ji, retired from being Swordholder, lives as the keeper of a museum on Pluto that preserves artifacts of human civilization. When the two-dimensional collapse begins, Pluto is the last refuge — and Luo Ji accepts his fate, choosing to remain with humanity's legacy as it is flattened into an eternal painting."
+    },
+    {
+      "id": "singers-world",
+      "name": "Singer's World",
+      "book": 3,
+      "chapter": "Singer",
+      "character": "The Singer",
+      "icon": "planet",
+      "x": 2200,
+      "y": 2500,
+      "description": "A glimpse into an alien civilization — the 'Singer' — who casually launches Dark Forest strikes at detected civilizations the way a farmer cleans weeds. The Singer flicks a dual-vector foil at Earth's solar system as a routine task, barely paying attention. This chapter reveals the terrifying mundanity of cosmic destruction."
+    },
+    {
+      "id": "dual-vector-foil-launch",
+      "name": "The Dark Forest — Dual-Vector Foil Launch",
+      "book": 3,
+      "chapter": "Singer",
+      "character": "The Singer",
+      "icon": "cosmic",
+      "x": 2300,
+      "y": 2600,
+      "description": "The Singer's civilization launches a dual-vector foil toward Earth's solar system — a weapon that collapses three-dimensional space into two dimensions. Unlike a photoid, which merely destroys, the foil reshapes the topology of space itself. It's chosen because it's cheap, clean, and ensures nothing can ever emerge from the flattened region."
+    },
+    {
+      "id": "death-line-warnings",
+      "name": "Deep Space — Death Line Warnings",
+      "book": 3,
+      "chapter": "Bunker Era",
+      "character": "Guan Yifan",
+      "icon": "cosmic",
+      "x": 2600,
+      "y": 600,
+      "description": "Scientist Guan Yifan explains the concept of 'death lines' — boundaries in space beyond which lightspeed travel is impossible due to reduced speed-of-light domains. Advanced civilizations have been waging wars by reducing physical constants, turning regions of space into traps. The universe itself is a battlefield scarred by ancient wars."
     },
     {
       "id": "two-dimensional-strike",
@@ -184,7 +646,7 @@
       "character": "Cheng Xin",
       "icon": "cosmic",
       "x": 850,
-      "y": 1200,
+      "y": 1650,
       "description": "A Dark Forest strike hits the solar system — not a photoid, but a 'dual-vector foil' that collapses 3D space into 2 dimensions. The entire solar system — planets, ships, space cities — is flattened into a 2D painting. Only lightspeed ships can escape the expanding collapse."
     },
     {
@@ -199,6 +661,39 @@
       "description": "Cheng Xin and her companion Guan Yifan escape the 2D collapse aboard a lightspeed ship built by Wade's team. They are among the last survivors of the solar system, hurtling into deep space at the speed of light."
     },
     {
+      "id": "solar-system-painting",
+      "name": "Solar System — The 2D Painting",
+      "book": 3,
+      "chapter": "The Great Resettlement",
+      "character": "Humanity",
+      "icon": "star",
+      "x": 900,
+      "y": 1750,
+      "description": "As the two-dimensional collapse completes, the entire solar system becomes a flat painting — the Sun, all eight planets, the bunker cities, billions of people, all rendered in infinite detail on a 2D plane. It is simultaneously the most beautiful and most horrifying image in the trilogy: an entire civilization preserved as art."
+    },
+    {
+      "id": "planet-blue",
+      "name": "Planet Blue (DX3906)",
+      "book": 3,
+      "chapter": "Outside of Time",
+      "character": "Cheng Xin / Guan Yifan",
+      "icon": "planet",
+      "x": 3300,
+      "y": 800,
+      "description": "Cheng Xin and Guan Yifan arrive at the star Yun Tianming gifted to Cheng Xin, finding Planet Blue — a habitable world. Here they discover a message from Yun Tianming and learn of the pocket universe he prepared. Planet Blue is a brief pastoral refuge before the final journey outside of time."
+    },
+    {
+      "id": "blue-space-voyage",
+      "name": "Blue Space — Deep Space Voyage",
+      "book": 3,
+      "chapter": "The Four-Dimensional Fragment",
+      "character": "Blue Space Crew",
+      "icon": "spaceship",
+      "x": 3200,
+      "y": 600,
+      "description": "The starship Blue Space, fled from the solar system after the dark battle, journeys into deep space for decades. Its crew becomes humanity's most isolated outpost — evolved into something new, shaped by the void. They are the first humans to encounter the four-dimensional fragment and to truly understand the universe's alien geometry."
+    },
+    {
       "id": "four-dimensional-fragment",
       "name": "4D Space Fragment",
       "book": 3,
@@ -208,6 +703,17 @@
       "x": 3400,
       "y": 500,
       "description": "The crew of Blue Space encounters a fragment of four-dimensional space — a 'bubble' left over from the universe's original higher dimensions. Inside, they experience 4D perception: they can see inside sealed rooms, inside human bodies, inside atoms. The fragment is slowly shrinking as the universe loses dimensions."
+    },
+    {
+      "id": "universe-mass-loss",
+      "name": "The Universe — Mass Death",
+      "book": 3,
+      "chapter": "Outside of Time",
+      "character": "Guan Yifan",
+      "icon": "cosmic",
+      "x": 3600,
+      "y": 500,
+      "description": "Guan Yifan reveals the ultimate crisis: the universe was originally ten-dimensional with a much faster speed of light. Eons of dark forest warfare have reduced dimensions and physical constants. Now civilizations are stealing mass to build pocket universes, and if enough mass is taken, the universe cannot collapse and be reborn. The cosmos itself is dying."
     },
     {
       "id": "pocket-universe",
@@ -221,38 +727,84 @@
       "description": "Cheng Xin and Guan Yifan discover a small universe created as a refuge — a pocket outside the main universe where time can pass differently. They learn that civilizations across the cosmos have been stealing mass from the main universe to build these refuges, and this theft is why the universe may not have enough mass to collapse and be reborn."
     },
     {
-      "id": "singers-world",
-      "name": "Singer's World",
+      "id": "universe-reset",
+      "name": "Return to the Main Universe",
       "book": 3,
-      "chapter": "Singer",
-      "character": "The Singer",
-      "icon": "planet",
-      "x": 2200,
-      "y": 2500,
-      "description": "A glimpse into an alien civilization — the 'Singer' — who casually launches Dark Forest strikes at detected civilizations the way a farmer cleans weeds. The Singer flicks a dual-vector foil at Earth's solar system as a routine task, barely paying attention. This chapter reveals the terrifying mundanity of cosmic destruction."
+      "chapter": "Outside of Time",
+      "character": "Cheng Xin",
+      "icon": "cosmic",
+      "x": 3800,
+      "y": 350,
+      "description": "Cheng Xin and Guan Yifan choose to return their mass to the main universe, leaving behind only a small ecosystem in a bottle and a message. They answer the call to help the universe retain enough mass for the Big Crunch and rebirth — an act of faith that a new universe will emerge from the old."
     }
   ],
   "narrativePath": [
     "cultural-revolution-beijing",
+    "ye-wenjie-university",
+    "inner-mongolia-labor",
     "red-coast-base",
     "ye-wenjie-sends-message",
+    "frontiers-of-science",
+    "wang-miao-countdown",
+    "cosmic-microwave-background",
+    "shi-qiang-investigation",
     "three-body-vr-game",
+    "human-formation-computer",
+    "three-body-game-pendulum",
+    "eto-meeting",
     "sophon-construction",
+    "trisolaran-fleet-launch",
     "trisolaris",
     "panama-canal",
+    "ye-wenjie-confession",
+    "un-crisis-meeting",
     "wallfacer-project",
+    "ye-wenjie-cosmic-sociology",
+    "other-wallfacers",
+    "zhang-beihai-meteorites",
     "luo-ji-lake-house",
+    "luo-ji-assassination",
+    "staircase-program",
+    "space-fleet-construction",
+    "hibernation-awakening",
+    "hines-mental-seal",
+    "natural-selection-mutiny",
     "doomsday-battle",
+    "droplet-probe",
+    "dark-battle",
     "curse-broadcast",
+    "star-187j3x1-destroyed",
+    "luo-ji-snowfield",
     "dark-forest-deterrence",
+    "bronze-age-trial",
+    "fleet-battle-aftermath",
+    "deterrence-era-peace",
     "cheng-xin-swordholder",
+    "cheng-xin-hibernation",
+    "halo-group",
+    "droplet-blockade",
     "gravitational-wave-broadcast",
+    "trisolaran-second-fleet",
+    "australia-resettlement",
+    "yun-tianming-fairy-tales",
     "trisolaris-destroyed",
-    "singers-world",
+    "gravitational-wave-antenna",
+    "wade-arrested",
+    "wade-lightspeed-drive",
+    "black-domain-proposal",
     "bunker-era",
+    "pluto-museum",
+    "singers-world",
+    "dual-vector-foil-launch",
+    "death-line-warnings",
     "two-dimensional-strike",
+    "solar-system-painting",
     "lightspeed-escape",
+    "blue-space-voyage",
     "four-dimensional-fragment",
-    "pocket-universe"
+    "planet-blue",
+    "universe-mass-loss",
+    "pocket-universe",
+    "universe-reset"
   ]
 }
