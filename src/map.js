@@ -171,7 +171,8 @@ export function renderWires(locations, narrativePath) {
     .each(function () {
       const length = this.getTotalLength();
       this.style.setProperty('--wire-length', length);
-      this.setAttribute('stroke-dasharray', `${length}`);
+      // Don't set stroke-dasharray here — let CSS handle inactive dashed style (6 4)
+      // We only set it to full length in updateActiveStep for the drawing animation
     });
 }
 
@@ -190,11 +191,22 @@ export function updateActiveStep(stepIndex, narrativePath, locations) {
       }
     });
 
-  // Update wires
+  // Update wires: active = solid (behind current), inactive = dashed (ahead)
   wireElements
     .classed('active', d => d.index < stepIndex)
     .classed('inactive', d => d.index >= stepIndex)
-    .classed('animating', false);
+    .classed('animating', false)
+    .each(function (d) {
+      if (d.index < stepIndex) {
+        // Active wires: clear dasharray so they render solid
+        this.removeAttribute('stroke-dasharray');
+        this.removeAttribute('stroke-dashoffset');
+      } else {
+        // Inactive wires: let CSS handle dashed style (6 4)
+        this.removeAttribute('stroke-dasharray');
+        this.removeAttribute('stroke-dashoffset');
+      }
+    });
 
   // Animate the wire leading to the active step
   if (stepIndex > 0) {
