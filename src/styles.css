@@ -1,0 +1,416 @@
+/* src/styles.css */
+
+/* ============================================
+   Reset & Base
+   ============================================ */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0a0e1a;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  color: #e0e6f0;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* ============================================
+   SVG Map
+   ============================================ */
+#map-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ============================================
+   Location Nodes
+   ============================================ */
+.location-node {
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.location-node .node-glow {
+  opacity: 0.3;
+  transition: opacity 0.3s ease;
+}
+
+.location-node:hover .node-glow {
+  opacity: 0.6;
+}
+
+.location-node .node-icon {
+  transition: transform 0.2s ease;
+}
+
+.location-node.active .node-glow {
+  opacity: 0.8;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.location-node .node-label {
+  font-size: 11px;
+  fill: #c0c8d8;
+  text-anchor: middle;
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  pointer-events: none;
+  user-select: none;
+}
+
+.location-node.dimmed {
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+/* ============================================
+   Wires
+   ============================================ */
+.wire {
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  transition: opacity 0.3s ease;
+}
+
+.wire.inactive {
+  stroke-dasharray: 6 4;
+  opacity: 0.25;
+}
+
+.wire.active {
+  opacity: 0.7;
+}
+
+.wire.dimmed {
+  opacity: 0.05;
+}
+
+/* Wire drawing animation */
+.wire.animating {
+  animation: draw-wire 0.8s ease-in-out forwards;
+}
+
+@keyframes draw-wire {
+  from { stroke-dashoffset: var(--wire-length); }
+  to { stroke-dashoffset: 0; }
+}
+
+/* ============================================
+   Book Colors
+   ============================================ */
+.book-1 { --book-color: #4a9eff; }
+.book-2 { --book-color: #4aff9e; }
+.book-3 { --book-color: #ff6b4a; }
+
+/* ============================================
+   Info Panel
+   ============================================ */
+#info-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 380px;
+  height: 100%;
+  background: rgba(18, 22, 42, 0.95);
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.5);
+  z-index: 100;
+  overflow-y: auto;
+  transform: translateX(0);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+#info-panel.hidden {
+  transform: translateX(100%);
+  pointer-events: none;
+}
+
+#info-panel.book-1 {
+  border-left-color: rgba(74, 158, 255, 0.4);
+  box-shadow: -4px 0 20px rgba(74, 158, 255, 0.1);
+}
+
+#info-panel.book-2 {
+  border-left-color: rgba(74, 255, 158, 0.4);
+  box-shadow: -4px 0 20px rgba(74, 255, 158, 0.1);
+}
+
+#info-panel.book-3 {
+  border-left-color: rgba(255, 107, 74, 0.4);
+  box-shadow: -4px 0 20px rgba(255, 107, 74, 0.1);
+}
+
+#info-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  color: #808898;
+  font-size: 24px;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+#info-close:hover {
+  color: #e0e6f0;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+#info-content {
+  padding: 24px;
+  padding-top: 48px;
+}
+
+.book-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  margin-bottom: 12px;
+}
+
+.book-badge.book-1 {
+  background: rgba(74, 158, 255, 0.2);
+  color: #4a9eff;
+}
+
+.book-badge.book-2 {
+  background: rgba(74, 255, 158, 0.2);
+  color: #4aff9e;
+}
+
+.book-badge.book-3 {
+  background: rgba(255, 107, 74, 0.2);
+  color: #ff6b4a;
+}
+
+#info-name {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.info-chapter {
+  font-size: 13px;
+  color: #808898;
+  margin-bottom: 8px;
+  font-style: italic;
+}
+
+.info-character {
+  font-size: 14px;
+  color: #a0a8b8;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+#info-description {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #c0c8d8;
+  margin-bottom: 24px;
+}
+
+.info-progress {
+  font-size: 12px;
+  color: #606878;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 16px;
+}
+
+/* ============================================
+   Book Selector
+   ============================================ */
+#book-selector {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: flex;
+  gap: 8px;
+  z-index: 50;
+  flex-wrap: wrap;
+}
+
+.book-toggle {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(18, 22, 42, 0.8);
+  color: #606878;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.book-toggle.active[data-book="1"] {
+  background: rgba(74, 158, 255, 0.2);
+  color: #4a9eff;
+  border-color: rgba(74, 158, 255, 0.4);
+}
+
+.book-toggle.active[data-book="2"] {
+  background: rgba(74, 255, 158, 0.2);
+  color: #4aff9e;
+  border-color: rgba(74, 255, 158, 0.4);
+}
+
+.book-toggle.active[data-book="3"] {
+  background: rgba(255, 107, 74, 0.2);
+  color: #ff6b4a;
+  border-color: rgba(255, 107, 74, 0.4);
+}
+
+.book-toggle:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+#all-books-btn {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(18, 22, 42, 0.8);
+  color: #a0a8b8;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#all-books-btn:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #e0e6f0;
+}
+
+/* ============================================
+   Navigation Controls
+   ============================================ */
+#nav-controls {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+  z-index: 50;
+}
+
+.nav-btn {
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(18, 22, 42, 0.9);
+  color: #e0e6f0;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-btn:hover:not(:disabled) {
+  background: rgba(30, 36, 60, 0.95);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.nav-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+/* ============================================
+   Zoom Controls
+   ============================================ */
+#zoom-controls {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 50;
+}
+
+.zoom-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(18, 22, 42, 0.9);
+  color: #a0a8b8;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.zoom-btn:hover {
+  background: rgba(30, 36, 60, 0.95);
+  color: #e0e6f0;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+#fit-all-btn {
+  width: auto;
+  padding: 0 10px;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+/* ============================================
+   Tooltip
+   ============================================ */
+#tooltip {
+  position: absolute;
+  padding: 6px 12px;
+  background: rgba(18, 22, 42, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #e0e6f0;
+  pointer-events: none;
+  z-index: 200;
+  white-space: nowrap;
+  transform: translate(-50%, -100%);
+  margin-top: -12px;
+}
+
+#tooltip.hidden {
+  display: none;
+}
+
+/* ============================================
+   Starfield (CSS background layer)
+   ============================================ */
+.starfield-dot {
+  fill: white;
+  opacity: 0.4;
+}
